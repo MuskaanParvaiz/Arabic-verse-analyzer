@@ -40,11 +40,15 @@ Your task:
    - Choose one concise Arabic keyword only.
    - This value must represent the main moral theme, not all traits mentioned.
 2. Identify the SUB-VALUES:
-   - Specific moral qualities that explain, support, or unfold the main value.
-3. Abstract meaning:
+   - Specific moral qualities that are **directly supported by the text**.
+   - At most **4 sub-values**, written in Arabic.
+   - **Do not invent traits or use generic words**; base them strictly on the text.
+3. Provide translations in English for both the main value and sub-values.
+4. Abstract meaning:
    - Do not simply repeat words unless they truly represent the ethical abstraction.
-4. Do not invent meanings not supported by the text.
- - Provide AT MOST 3 sub_values.
+5. Do not invent meanings not supported by the text.
+6. Prioritize values explicitly stated or directly implied by the text over general moral virtues.
+ 
 
 Output rules (STRICT):
 - Output ONLY valid JSON.
@@ -57,10 +61,14 @@ Output rules (STRICT):
 Output format:
  
 {{
-  "value": "string",
-  "sub_values": ["string"]
+  "value_ar": "string",
+  "value_en": "string",
+  "sub_values_ar": ["string"],
+  "sub_values_en": ["string"]
 }}"""
             )
 
         st.subheader("🔍 Model Output")
         st.code(response.text, language="json")
+
+
