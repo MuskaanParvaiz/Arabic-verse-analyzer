@@ -43,6 +43,7 @@ Your task:
    - Specific moral qualities that are **directly supported by the text**.
    - At most **4 sub-values**, written in Arabic.
    - **Do not invent traits or use generic words**; base them strictly on the text.
+   - assgin a demonistation percentage for each value 
 3. Provide translations in English for both the main value and sub-values.
 4. Abstract meaning:
    - Do not simply repeat words unless they truly represent the ethical abstraction.
