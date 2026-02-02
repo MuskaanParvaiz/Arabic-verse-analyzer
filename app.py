@@ -15,20 +15,20 @@ if not API_KEY:
 client = genai.Client(api_key=API_KEY)
 
 # ------------------ UI ------------------
-st.set_page_config(page_title="Ethical Value Analyzer", layout="centered")
-st.title("📖 Islamic Ethical Value Analyzer")
+st.set_page_config(page_title="محلل القصص القيمي", layout="centered")
+st.title("📖 التحليل القصصي القيمي")
 
 INPUTTEXT = st.text_area(
-    "Enter Qur’anic verse / Hadith / Historical narrative",
+    "اضف القصة",
     height=220
 )
 
 # ------------------ ACTION ------------------
-if st.button("Analyze"):
+if st.button("تحليل"):
     if not INPUTTEXT.strip():
         st.warning("Please enter text to analyze.")
     else:
-        with st.spinner("Analyzing..."):
+        with st.spinner("جاري التحليل"):
             response = client.models.generate_content(
                 model="gemini-3-flash-preview",
                 contents=f"""You are an expert in classical Arabic and Islamic ethical analysis.
